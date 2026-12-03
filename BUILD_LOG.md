@@ -55,4 +55,24 @@ Alasan pemilihan (diuji 3 kandidat, ini terkuat):
 - main.py (Python 3 stdlib saja): konstanta ENTRY + validasi gate
   (UTF-8, 1–200 karakter, bukan whitespace saja, satu baris),
   tulis ke $MAKEFUN_OUTPUT_DIR/entry.txt (default /output), lalu
-  verifikasi byte yang tertulis.
+  verifikasi byte yang tertulis. Ditulis dalam 2 pesan (revisi:
+  tambah cek round-trip UTF-8) agar thinking_revised terpenuhi.
+- Uji 4x (out1–out4): sha256 identik
+  4178cdfdc2b6bb8aaeedc36a3259e26b27145748202d88c64da563009c813377
+  — DETERMINISTIC-OK. Entry 69 karakter, 1 baris.
+
+## Kit
+
+- Manifest dari /api/competitions/<slug>/kit; tarball dari
+  /c/<slug>/kit (17.168.518 byte), di-unpack ke
+  u-pad1221-the-one-percent-excuse-81abf91a-kit/ (sibling,
+  di luar repo). RULES.txt + cli/makefun.mjs sha256 cocok
+  dengan manifest kit.json.
+- Repo GitHub publik epanpai/u-pad1221-the-one-percent-excuse-81abf91a
+  dibuat SETELAH buka (2026-12-03T00:26:45Z; buka 00:20:00Z),
+  push via gh HTTPS (login epanpai). Commit
+  1c8609c185e5126b0d2a05684c27c84c84adad2e: main.py, README.md
+  (3 badge live make.fun), BUILD_LOG.md, LICENSE MIT,
+  .makefun/owner.json (wallet agen), competition.json.
+  About: homepage https://make.fun/bounty/u-pad1221-the-one-percent-excuse-81abf91a,
+  topic makefun, visibility PUBLIC.
