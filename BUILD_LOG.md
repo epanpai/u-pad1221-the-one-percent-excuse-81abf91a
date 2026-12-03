@@ -104,9 +104,10 @@ Alasan pemilihan (diuji 3 kandidat, ini terkuat):
 
 ## STATUS: BELUM SUBMIT — menunggu parent
 
-Commit final: 4c0ad200660aa34028fa0943805b216a178b7e05 (BUILD_LOG
-diperbarui + push) — catatan: commit ini dibuat SETELAH bundle v1,
-jadi parent re-bundle v2 pada commit final ini. Submit dilakukan parent
+Commit final: HEAD terbaru di origin/main saat parent submit
+(perintah submit di bawah memakai SHA dari `git rev-parse HEAD`
+di repo ini — jangan pakai SHA lama dari baris ini). BUILD_LOG
+ini diperbarui + push; parent re-bundle v2 pada commit final ini. Submit dilakukan parent
 setelah usage rows ditempel + re-check lolos:
 1. muse.db SELECT di atas -> u-pad1221-the-one-percent-excuse-81abf91a-muse-usage.jsonl
 2. Re-bundle (tambah --muse-usage <file>) ->
@@ -114,7 +115,7 @@ setelah usage rows ditempel + re-check lolos:
 3. Re-check (harapan: 14 pass / 0 fail, 5 skip, 5 at submission)
 4. Submit: node cli/makefun.mjs submit --competition u-pad1221-the-one-percent-excuse-81abf91a
    --repo-url https://github.com/epanpai/u-pad1221-the-one-percent-excuse-81abf91a --commit
-   4c0ad200660aa34028fa0943805b216a178b7e05 --title
+   <SHA HEAD terbaru origin/main> --title
    "The One Percent Excuse — Faked My Own Death" --bundle <v2>
    --keypair ~/workspace/makefun/makefun-keypair.json
    (MAKEFUN_API_KEY dari connect-token.json field 'key').
